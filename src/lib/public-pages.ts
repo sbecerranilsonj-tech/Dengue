@@ -7,6 +7,17 @@ export const navigation = [
   { href: "/consejos", title: "Consejos" }
 ] as const;
 
+export const searchIndex = [
+  { href: "/evaluacion", title: "Test Semáforo: ¿Soy paciente sospechoso?", keywords: "semaforo test sospechoso cuestionario grupo a b1 b2 c verde amarillo rojo triaje" },
+  { href: "/que-es", title: "¿Qué es el Dengue? y sus 3 Fases", keywords: "virus aedes aegypti febril critica recuperacion fiebre 39 40 exantema leucopenia plasma" },
+  { href: "/signos-alarma", title: "Signos de Alarma (Alerta de Emergencia)", keywords: "dolor abdominal vomitos persistentes sangrado encias nariz letargo mareos orina hinchazon emergencia" },
+  { href: "/transmision", title: "¿Cómo se transmite y a quiénes afecta?", keywords: "picadura hembra agua limpia gestantes ninos lactantes adultos mayores comorbilidades diabetes" },
+  { href: "/prevencion", title: "Prevención: Criaderos, Repelente e Hidratación", keywords: "lavar escobillar tapar inservibles arena humeda mosquiteros deet sro paracetamol bano tibia" },
+  { href: "/prevencion#automedicacion", title: "Prohibida la Automedicación (AINEs)", keywords: "aspirina ibuprofeno diclofenaco naproxeno metamizol dipirona corticoides hemorragia higado" },
+  { href: "/consejos", title: "Consejos Útiles, 113 Salud y Reporte de Criaderos", keywords: "113 salud gratuito pimentel aislamiento centro de salud reporte criadero consulta" },
+  { href: "/monitoreo", title: "Panel de Monitoreo Comunitario", keywords: "historial estadisticas registros atenciones seguimiento monitoreo" }
+] as const;
+
 export type Article = {
   eyebrow: string;
   title: string;
