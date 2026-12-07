@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { LoginForm } from "@/components/login-form";
+export default function Page() { return <main className="login-page"><div className="login-shell"><section className="login-brand"><strong>✳ &nbsp; InfoDengue</strong><div><span aria-hidden="true">✳</span><h2>Centro de Salud de Pimentel</h2></div></section><section className="login-content"><h1>Monitoreo comunitario</h1><p>Ingresa para consultar evaluaciones y revisar reportes vecinales.</p><div className="demo-notice">Cuenta local nueva. No uses las credenciales del sitio original.</div><LoginForm /><Link className="back-link" href="/">Volver a InfoDengue</Link></section></div></main>; }

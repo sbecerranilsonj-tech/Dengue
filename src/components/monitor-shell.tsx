@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { SignOut } from "./sign-out";
+
+export function MonitorShell({ children, section }: { children: React.ReactNode; section: "resumen" | "evaluaciones" | "reportes" }) {
+  return <div className="monitor-shell"><header className="monitor-header"><div className="container"><Link className="monitor-brand" href="/monitoreo"><span className="brand-icon" aria-hidden="true">✳</span><span><strong>InfoDengue</strong><small>Monitoreo comunitario local</small></span></Link><div className="monitor-header-actions"><Link className="button secondary" href="/">Sitio público</Link><SignOut /></div></div></header><div className="container"><nav className="monitor-nav" aria-label="Navegación del monitoreo"><Link aria-current={section === "resumen" ? "page" : undefined} href="/monitoreo">Resumen</Link><Link aria-current={section === "evaluaciones" ? "page" : undefined} href="/monitoreo/evaluaciones">Evaluaciones</Link><Link aria-current={section === "reportes" ? "page" : undefined} href="/monitoreo/reportes">Reportes y consultas</Link></nav><div className="demo-notice" role="status"><strong>En desarrollo local:</strong> las evaluaciones visibles son ejemplos ficticios. No uses este panel para pacientes hasta validar el test y la protección de datos.</div>{children}</div></div>;
+}
