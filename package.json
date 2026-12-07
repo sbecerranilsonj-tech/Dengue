@@ -5,9 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "start": "next start -H 0.0.0.0",
     "test": "node --import tsx --test tests/*.test.mjs",
     "db:init": "node scripts/init-db.mjs",
-    "auth:migrate": "npx auth@1.7.29 migrate --config src/lib/auth.ts --yes",
+    "auth:migrate": "auth migrate --config src/lib/auth.ts --yes",
     "admin:create": "node --env-file=.env.local --import tsx scripts/create-admin.ts"
   },
   "dependencies": {
@@ -22,6 +23,7 @@
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "auth": "^1.7.29",
     "tsx": "^4.23.15",
     "typescript": "^5.0.0"
   }
