@@ -4,7 +4,7 @@
 .hero-inner{grid-template-columns:1.22fr 1fr;gap:30px;position:relative;z-index:1}
 .hero-copy>.eyebrow{padding:8px 15px;border:1px solid #c4deef;background:white;border-radius:40px;color:var(--blue);box-shadow:0 5px 20px #123d7815}
 .hero-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.hero-heading h1{font-size:clamp(4rem,6vw,5.8rem);letter-spacing:-.07em;margin:17px 0 0}
+.hero-heading h1{font-size:clamp(2.9rem,5.7vw,5.2rem);font-weight:900;letter-spacing:-.05em;margin:17px 0 0}
 .hero-heading h2{font-size:clamp(1.8rem,2.5vw,2.3rem);line-height:1.15;color:var(--navy);margin:0 0 18px}
 .hero-heading em{font-style:normal;color:#d4262e}
 .hero-heading .mosquito{width:32%;height:auto;object-fit:contain;mix-blend-mode:multiply}
@@ -29,5 +29,5 @@
 .home-section .test-callout h2{font-size:1.4rem;margin:4px 0;color:var(--navy)}
 .home-section .test-callout p{margin:0}
 @media(max-width:1100px){.home-section .card-grid{grid-template-columns:repeat(3,1fr)}.hero-inner{grid-template-columns:1fr 1fr}.hero-heading .mosquito{width:34%}}
-@media(max-width:700px){.hero{padding:36px 0 70px}.hero-inner{grid-template-columns:1fr;gap:20px}.hero-heading h1{font-size:4rem}.hero-heading h2{font-size:1.8rem}.hero-visual>img{max-height:260px}.home-section .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-help{grid-template-columns:1fr}.home-section .test-callout{flex-direction:column;align-items:flex-start}.info-card p{min-height:90px}.hero:after{height:46px}}
+@media(max-width:700px){.hero{padding:25px 0 60px}.hero-inner{grid-template-columns:1fr;gap:14px}.hero-heading h1{font-size:3rem}.hero-heading h2{font-size:1.55rem;margin-bottom:12px}.hero-heading .mosquito{width:30%}.hero-copy>.eyebrow{font-size:.76rem;padding:7px 12px}.hero-intro{padding:12px 14px!important;font-size:.95rem!important}.hero .button-row{flex-direction:column}.hero .button{width:100%}.hero-visual>img{max-height:250px}.no-mosquito{width:72px;height:72px;font-size:1.8rem;bottom:-14px;left:-10px}.home-section .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-help{grid-template-columns:1fr}.home-section .test-callout{flex-direction:column;align-items:flex-start}.info-card p{min-height:90px}.hero:after{height:46px}}
 @media(max-width:390px){.home-section .card-grid{grid-template-columns:1fr}.info-card p{min-height:0}}
